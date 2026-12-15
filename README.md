@@ -1,21 +1,18 @@
 
 <div align="center">
 
-<img src="./sikbd-banner.png" width="100%" alt="SIKBD Database Security Banner">
+<img src="./sikbd-banner.png" width="100%" alt="SIKBD Banner">
 
-# 🛡️ SIKBD PROJECT
+# 🛡️ SIKBD
 ### SISTEM INFORMASI KEAMANAN BASIS DATA
 
 **Database Security Information System**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Security](https://img.shields.io/badge/Database-Security-00C896?style=for-the-badge)
-![Status](https://img.shields.io/badge/Academic-Project-blue?style=for-the-badge)
+![Project](https://img.shields.io/badge/Academic-Project-2563EB?style=for-the-badge)
 
-**Developed by M. Fais Maulana & Team**
-
-Informatics Engineering Student | UHAMKA
+**Developed by Informatics Engineering Students — UHAMKA**
 
 </div>
 
@@ -23,144 +20,161 @@ Informatics Engineering Student | UHAMKA
 
 ## 📌 PROJECT OVERVIEW
 
-SIKBD (Sistem Informasi Keamanan Basis Data) merupakan aplikasi berbasis web yang dikembangkan sebagai proyek akademik untuk mempelajari pengelolaan dan keamanan basis data.
+SIKBD (Sistem Informasi Keamanan Basis Data) merupakan aplikasi berbasis web yang dikembangkan sebagai proyek akademik untuk mempelajari pengelolaan informasi dan keamanan basis data.
 
-Aplikasi ini dirancang untuk membantu pengelolaan informasi keamanan basis data melalui sistem yang terstruktur, pengelolaan pengguna, serta fitur administrasi dan dokumentasi.
+Aplikasi ini memiliki dashboard administrasi yang digunakan untuk memantau informasi pengguna, data karyawan, data pelanggan, insiden keamanan, serta aktivitas audit sistem.
 
-Project ini menjadi implementasi pembelajaran mengenai pengembangan sistem informasi, pengelolaan database, dan penerapan konsep keamanan aplikasi web.
+SIKBD dikembangkan dengan studi kasus PT Arunika Digital Nusantara sebagai simulasi penerapan sistem informasi dalam pengelolaan keamanan basis data.
 
 ## 🎯 PROJECT OBJECTIVES
 
+- Mengembangkan aplikasi sistem informasi berbasis web.
 - Memahami konsep keamanan basis data.
-- Mengimplementasikan autentikasi pengguna.
-- Mengelola informasi melalui operasi CRUD.
-- Memahami pengelolaan hak akses pengguna.
-- Mempelajari perlindungan aplikasi web.
-- Mengimplementasikan dokumentasi dan pengelolaan data.
+- Mempelajari autentikasi dan pengelolaan pengguna.
+- Memahami pengaturan hak akses berdasarkan peran pengguna.
+- Mempelajari pengelolaan data dan administrasi sistem.
+- Memahami proses audit dan pencatatan insiden keamanan.
 
-## ⚙️ MAIN FEATURES
+## ⚙️ APPLICATION FEATURES
 
-### 01. Authentication & Access Management
-- Autentikasi pengguna.
-- Pengelolaan akses pengguna.
-- Pengelolaan password.
+### 01. Login & Authentication
+- Halaman login pengguna.
+- Login menggunakan username atau email.
+- Autentikasi password.
+- Akun demo untuk pengujian aplikasi.
 
-### 02. Dashboard Management
-- Halaman dashboard sistem.
-- Informasi dan navigasi aplikasi.
-- Antarmuka administrasi.
+### 02. Dashboard
+- Ringkasan total pengguna.
+- Ringkasan total karyawan.
+- Ringkasan total pelanggan.
+- Informasi insiden keamanan.
+- Grafik aktivitas login.
+- Informasi status sistem.
 
-### 03. Database Management
-- Create, Read, Update, Delete (CRUD).
-- Penambahan dan pembaruan data.
-- Penghapusan dan penampilan informasi.
+### 03. Manajemen Pengguna
+- Menampilkan daftar pengguna.
+- Menambahkan pengguna baru.
+- Mengedit informasi pengguna.
+- Menghapus pengguna.
+- Pengelolaan role pengguna.
+- Informasi status akun.
 
-### 04. Database Security
-- Authentication.
-- Access Control.
-- CSRF Protection.
-- Password Management.
-- Database Backup.
+### 04. Data Karyawan
+Menu pengelolaan informasi data karyawan dalam sistem.
 
-### 05. Data Export
-- CSV.
-- PDF.
-- Excel.
+### 05. Data Pelanggan
+Menu pengelolaan informasi data pelanggan dalam sistem.
+
+### 06. Insiden Keamanan
+Menu informasi dan pengelolaan insiden keamanan sistem.
+
+### 07. Audit Sistem
+Menu untuk pengelolaan informasi audit sistem.
+
+### 08. Temuan Audit
+Menu untuk mencatat dan mengelola temuan audit.
+
+> Catatan: Daftar menu mengikuti tampilan aplikasi. Detail operasional masing-masing modul perlu disesuaikan dengan implementasi aktual.
+
+## 🖥️ APPLICATION SCREENSHOTS
+
+Berikut dokumentasi tampilan aplikasi SIKBD.
+
+### 01. Login Page
+
+Halaman autentikasi yang digunakan pengguna untuk masuk ke aplikasi SIKBD.
+
+<div align="center">
+<img src="./login.png" width="100%" alt="SIKBD Login Page">
+</div>
+
+### 02. Dashboard
+
+Dashboard menampilkan ringkasan informasi pengguna, karyawan, pelanggan, insiden keamanan, aktivitas login, dan informasi sistem.
+
+<div align="center">
+<img src="./dashboard.png" width="100%" alt="SIKBD Dashboard">
+</div>
+
+### 03. Manajemen Pengguna
+
+Halaman untuk melihat dan mengelola akun pengguna, termasuk penambahan, pengeditan, penghapusan, role, dan status akun.
+
+<div align="center">
+<img src="./manajemen-pengguna.png" width="100%" alt="SIKBD User Management">
+</div>
 
 ## 🧰 TECHNOLOGY STACK
 
-| Technology | Description |
+| Technology | Function |
 |---|---|
 | PHP | Backend Development |
 | MySQL | Database Management |
 | HTML | Web Structure |
-| CSS | Interface Styling |
+| CSS | Interface Design |
 | JavaScript | Frontend Interaction |
 
-## 📁 PROJECT STRUCTURE
+## 🔄 SYSTEM DEVELOPMENT LIFE CYCLE
 
-```text
-SIKBD-Project/
-│
-├── .htaccess
-├── README.md
-├── auth.php
-├── autoload.php
-├── backup.php
-├── change-password.php
-├── csrf.php
-├── dashboard.php
-├── footer.php
-├── header.php
-├── index.php
-├── sidebar.php
-├── tentang.php
-└── sikbd-banner.png
-```
+Pengembangan aplikasi dilakukan melalui beberapa tahapan:
 
-## 🔐 SECURITY IMPLEMENTATION
+1. **Planning** — Menentukan tujuan dan kebutuhan sistem.
+2. **Analysis** — Menganalisis kebutuhan aplikasi.
+3. **Design** — Merancang antarmuka dan struktur sistem.
+4. **Implementation** — Mengembangkan aplikasi menggunakan teknologi web.
+5. **Testing** — Menguji fungsi aplikasi.
+6. **Evaluation** — Mengevaluasi hasil pengembangan.
 
-Project ini mempelajari beberapa konsep keamanan aplikasi web:
+## 🏢 CASE STUDY
 
-| Security Concept | Description |
-|---|---|
-| Authentication | Verifikasi identitas pengguna |
-| Access Control | Pengaturan hak akses |
-| CSRF Protection | Perlindungan terhadap serangan CSRF |
-| Password Management | Pengelolaan keamanan password |
-| Database Backup | Pencadangan basis data |
+**PT Arunika Digital Nusantara**
 
-## 🔄 DEVELOPMENT APPROACH
+SIKBD menggunakan studi kasus PT Arunika Digital Nusantara sebagai konteks simulasi pengelolaan informasi keamanan basis data.
 
-Tahapan pengembangan project:
+Sistem dirancang untuk memberikan gambaran mengenai pengelolaan pengguna, data perusahaan, insiden keamanan, dan proses audit melalui aplikasi berbasis web.
 
-1. Requirement Analysis — identifikasi kebutuhan sistem.
-2. System Design — perancangan struktur aplikasi.
-3. Implementation — pengembangan aplikasi.
-4. Testing — pengujian fungsi sistem.
-5. Evaluation — evaluasi hasil implementasi.
+## 📚 PROJECT INFORMATION
 
-## 📸 APPLICATION SCREENSHOTS
-
-Dokumentasi tampilan aplikasi akan ditampilkan pada bagian ini.
-
-## 🎓 PROJECT INFORMATION
-
-| Information | Details |
+| Information | Description |
 |---|---|
 | Project Name | SIKBD |
 | Full Name | Sistem Informasi Keamanan Basis Data |
-| Category | Academic Project |
+| Project Type | Academic Project |
 | Platform | Web Application |
 | Backend | PHP |
 | Database | MySQL |
+| Case Study | PT Arunika Digital Nusantara |
 | Institution | UHAMKA |
-| Developer | M. Fais Maulana & Team |
+| Department | Informatics Engineering |
 
-## 👨‍💻 DEVELOPER
+## 👨‍💻 DEVELOPMENT TEAM
 
-**M. Fais Maulana**
+1. MUHAMMAD FAIS MAULANA — 2603015001
+2. MUHAMMAD ARSYL ADZIM — 2603015046
+3. EURICO DARU LUMINTANG — 2603015050
+4. UBAEIDILLAH FAQIH — 2603015095
 
-Informatics Engineering Student — UHAMKA
+## 🚀 PROJECT GOALS
 
-Areas of Interest:
+Melalui proyek ini, kami berharap dapat meningkatkan pemahaman mengenai:
 
-- IT Support & Troubleshooting
+- Web Application Development
 - Database Management
-- System Administration
-- Web Development
+- User Management
 - Information Security
+- System Analysis
+- Software Development Life Cycle (SDLC)
 
 ---
 
 <div align="center">
 
-### BUILD • SECURE • MANAGE
-
 **SIKBD PROJECT**
 
-Academic Project | UHAMKA
+*Learn • Develop • Secure*
 
-Developed by M. Fais Maulana & Team
+Informatics Engineering — UHAMKA
+
+**© 2026 Academic Project**
 
 </div>
