@@ -30,4 +30,51 @@ Pengujian dilakukan secara lokal menggunakan XAMPP, PHP, dan MySQL.
 - Browser: Google Chrome
 - Mode pengujian: Localhost
 
-**Catatan:** Pengujian dilakukan menggunakan data simulasi untuk kebutuhan akademik. Pengujian persetujuan Admin, penyelesaian oleh Staff IT, audit log, dan ekspor laporan masih menjadi bagian pengujian lanjutan.
+## Dokumentasi Pengujian Sistem
+
+Pengujian aplikasi dilakukan secara lokal menggunakan XAMPP, PHP, dan MySQL.
+
+### Hasil Pengujian
+
+| No. | Skenario Pengujian | Hasil |
+|---|---|---|
+| 1 | Menjalankan Apache dan MySQL | Berhasil |
+| 2 | Mengakses phpMyAdmin | Berhasil |
+| 3 | Koneksi aplikasi dengan database MySQL | Berhasil |
+| 4 | Login Admin | Berhasil |
+| 5 | Login Staff IT | Berhasil |
+| 6 | Login Klien Bank | Berhasil |
+| 7 | Mengakses Dashboard | Berhasil |
+| 8 | Mengelola data Klien Bank | Berhasil diuji |
+| 9 | Mengakses Layanan Keamanan | Berhasil |
+| 10 | Membuat permintaan layanan keamanan | Berhasil |
+| 11 | Persetujuan permintaan oleh Admin | Berhasil |
+| 12 | Pemrosesan permintaan oleh Staff IT | Berhasil |
+| 13 | Memeriksa Audit Log | Berhasil |
+| 14 | Melihat Laporan | Berhasil |
+| 15 | Ekspor laporan PDF | Berhasil |
+| 16 | Ekspor laporan Excel | Berhasil |
+| 17 | Ekspor laporan CSV | Berhasil |
+
+### Alur Pengujian
+
+1. Klien Bank login dan mengajukan permintaan layanan keamanan.
+2. Admin memeriksa dan menyetujui permintaan.
+3. Staff IT memproses permintaan hingga selesai.
+4. Admin memeriksa aktivitas melalui Audit Log.
+5. Admin melihat laporan dan mencoba fitur ekspor.
+
+### Lingkungan Pengujian
+
+- Sistem Operasi: Windows
+- Web Server: Apache (XAMPP)
+- Database: MySQL
+- Bahasa Pemrograman: PHP
+- Browser: Google Chrome
+- Mode Pengujian: Localhost
+
+### Kesimpulan Pengujian
+
+Berdasarkan pengujian yang telah dilakukan, fitur-fitur utama MSI Service Management dapat dijalankan dengan baik pada lingkungan lokal. Proses pengajuan, persetujuan, pemrosesan layanan, pencatatan aktivitas, serta pembuatan laporan berhasil diuji menggunakan data simulasi.
+
+**Catatan:** Pengujian ini merupakan pengujian fungsional pada lingkungan lokal, bukan audit keamanan independen atau pengujian sistem produksi.
