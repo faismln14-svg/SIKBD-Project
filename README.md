@@ -1,229 +1,297 @@
-# 👋 Hi, I'm M. Fais Maulana
+# 🛡️ MSI SERVICE MANAGEMENT
 
-![FAIS GitHub Banner](https://raw.githubusercontent.com/faismln14-svg/faismln14-svg/main/fais-banner.svg)
+![MSI Service Management Banner](./msi-service-management-banner.png)
 
-**Warehouse Administrator | Informatics Engineering Student | Aspiring IT Support**
+**Web-Based IT Service Management & Database Security Management**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/faismln14-svg)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-fais-maulana)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:faismln14@gmail.com)
+Simulasi pengelolaan layanan keamanan dan infrastruktur teknologi informasi untuk studi kasus PT Mastersystem Infotama Tbk.
 
----
-
-## 👨‍💻 About Me
-
-I am **M. Fais Maulana**, a Warehouse Administrator and an active Informatics Engineering student at **Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**.
-
-I have professional experience in warehouse operations, inventory control, warehouse administration, and SAP ERP. Alongside my professional work, I am developing my technical skills and exploring information technology, particularly IT Support, system administration, and web application development.
-
-I enjoy learning new technologies and building practical projects to improve my technical and problem-solving skills.
-
-### Quick Information
-
-- 💼 Current Position: Warehouse Administrator
-- 🎓 Education: Active Student — Informatics Engineering, UHAMKA
-- 🏢 Previous Experience: Warehouse Operator & Forklift Operator
-- 🖥️ Enterprise System: SAP ERP
-- 🌱 Currently Learning: Web Development, Database Management, and IT Support
-- 🎯 Career Goal: IT Support / System Administration
+![Academic Prototype](https://img.shields.io/badge/Project-Academic%20Prototype-087A50?style=for-the-badge)
+![Web Application](https://img.shields.io/badge/Platform-Web%20Application-087A50?style=for-the-badge)
+![Development](https://img.shields.io/badge/Status-Development-16A34A?style=for-the-badge)
 
 ---
 
-## 🎯 Career Focus
+## 📌 Tentang Proyek
 
-| Area | Focus |
+**MSI Service Management** merupakan aplikasi web prototype yang dikembangkan sebagai implementasi proyek akademik Sistem Informasi Keamanan Basis Data.
+
+Aplikasi ini menggunakan studi kasus yang terinspirasi dari layanan teknologi informasi dan infrastruktur PT Mastersystem Infotama Tbk.
+
+Sistem dirancang untuk menyimulasikan proses pengelolaan layanan keamanan TI, permintaan layanan dari klien, proses persetujuan, pemantauan pekerjaan, serta pencatatan aktivitas sistem.
+
+> **Catatan:** Aplikasi ini merupakan prototype akademik untuk pembelajaran dan demonstrasi. Aplikasi bukan produk resmi PT Mastersystem Infotama Tbk dan tidak terhubung dengan sistem internal perusahaan.
+
+---
+
+## 🎯 Tujuan Pengembangan
+
+- Menerapkan konsep Sistem Informasi Keamanan Basis Data.
+- Membuat simulasi pengelolaan layanan TI berbasis web.
+- Mengelola permintaan layanan dari klien.
+- Menyediakan alur persetujuan dan pemrosesan permintaan.
+- Menerapkan pembagian hak akses berdasarkan peran pengguna.
+- Menyediakan pencatatan aktivitas melalui audit log.
+- Menyajikan laporan dan informasi pengelolaan layanan.
+
+---
+
+## 🖥️ Application Preview
+
+### 01. Login Page
+
+Halaman autentikasi untuk mengakses aplikasi sesuai akun dan hak akses pengguna.
+
+![MSI Login Page](./msi-login.webp.png)
+
+### 02. Admin Dashboard
+
+Dashboard administrator sebagai pusat kendali untuk memantau aktivitas layanan, permintaan, dan informasi klien.
+
+![MSI Admin Dashboard](./msi-dashboard.webp.png)
+
+---
+
+## ⚙️ Fitur Utama
+
+| No. | Modul | Deskripsi |
+|---|---|---|
+| 01 | Dashboard | Menampilkan ringkasan aktivitas dan status permintaan layanan. |
+| 02 | Klien Bank | Mengelola informasi klien bank. |
+| 03 | Layanan Keamanan | Mengelola informasi layanan keamanan TI. |
+| 04 | Permintaan Layanan | Mengelola pengajuan permintaan layanan dari klien. |
+| 05 | Laporan | Menampilkan laporan aktivitas dan penyelesaian layanan. |
+| 06 | Audit Log | Mencatat aktivitas pengguna dalam sistem. |
+| 07 | Akun Saya | Mengelola informasi akun pengguna. |
+
+---
+
+## 👥 Role & Hak Akses Pengguna
+
+| Role | Tanggung Jawab |
 |---|---|
-| IT Support | Technical troubleshooting, hardware, and software support |
-| System Administration | Operating systems, configuration, and maintenance |
-| Web Development | Developing practical web applications |
-| Database Management | Database design, SQL, and data management |
-| Warehouse Information Systems | Inventory monitoring and warehouse administration |
+| Admin | Mengelola data sistem, klien, layanan, pengguna, laporan, dan audit log. |
+| Staff IT | Menangani dan memproses permintaan layanan dari klien. |
+| Client / Bank | Mengajukan permintaan layanan dan memantau status permintaan. |
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🔄 Alur Sistem
 
-### Programming & Web Development
+Berikut gambaran umum alur pengelolaan permintaan layanan dalam aplikasi.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Login Pengguna]
+    B --> C{Identifikasi Role}
 
-### Database & Development Tools
+    C -->|Admin| D[Dashboard Admin]
+    C -->|Staff IT| E[Dashboard Staff IT]
+    C -->|Client Bank| F[Dashboard Client]
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
+    F --> G[Mengajukan Permintaan Layanan]
+    G --> H[Permintaan Masuk ke Sistem]
+    H --> D
 
-### Enterprise & Operational Systems
+    D --> I[Verifikasi Permintaan]
+    I --> J{Persetujuan}
 
-![SAP ERP](https://img.shields.io/badge/SAP_ERP-0FA3E0?style=flat-square&logo=sap&logoColor=white)
-![Inventory Control](https://img.shields.io/badge/Inventory_Control-2E8B57?style=flat-square)
-![Warehouse Management](https://img.shields.io/badge/Warehouse_Management-356859?style=flat-square)
+    J -->|Disetujui| E
+    J -->|Ditolak| K[Status Ditolak]
 
----
+    E --> L[Proses Permintaan]
+    L --> M[Pembaruan Status]
+    M --> N[Penyelesaian Layanan]
 
-## 🚀 Featured Projects
-
-### 01 — MSI Service Management
-
-**Web-Based IT Service Management System**
-
-An academic web application based on an IT service management case study inspired by PT Mastersystem Infotama Tbk.
-
-#### Application Preview
-
-**Login Page**
-
-![MSI Login Page](https://github.com/faismln14-svg/SIKBD-Project/blob/main/msi-login.webp.png?raw=true)
-
-**Admin Dashboard**
-
-![MSI Admin Dashboard](https://github.com/faismln14-svg/SIKBD-Project/blob/main/msi-dashboard.webp.png?raw=true)
-
-#### Key Features
-
-- Role-based access: Admin, IT Staff, and Client.
-- IT service request management.
-- Request approval and processing workflow.
-- Audit log monitoring.
-- Reports and data export to CSV, Excel, and PDF.
-
-**Technology:** PHP, MySQL, HTML, CSS, JavaScript.
-
-> Academic project tested locally using simulated data. Not an official system of PT Mastersystem Infotama Tbk.
-
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/faismln14-svg/SIKBD-Project)
+    N --> O[Audit Log dan Laporan]
+    K --> O
+    O --> P([Selesai])
+```
 
 ---
 
-### 02 — SIM Pergudangan
+## 🔐 Konsep Keamanan Sistem
 
-**Warehouse Management Information System Prototype**
+Konsep keamanan basis data dan pengelolaan akses diterapkan melalui beberapa pendekatan:
 
-A web-based prototype designed to simulate warehouse administration and inventory management processes.
+- **Authentication:** Proses autentikasi pengguna sebelum mengakses sistem.
+- **Role-Based Access Control:** Pembatasan akses berdasarkan peran pengguna.
+- **Data Management:** Pengelolaan data klien dan permintaan layanan.
+- **Audit Log:** Pencatatan aktivitas pengguna untuk membantu proses pemantauan.
+- **Reporting:** Penyajian informasi aktivitas dan status layanan.
 
-#### Key Features
-
-- Product data management.
-- Incoming and outgoing goods records.
-- Stock monitoring and stock opname.
-- Warehouse location management.
-- Operational reports.
-- User and settings management.
-
-**Technology:** HTML, CSS, JavaScript, LocalStorage.
-
-> Prototype project using local simulation data. Not connected to any company's internal system.
-
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/faismln14-svg/sim-pergudangan)
+Implementasi tersebut digunakan sebagai simulasi penerapan konsep keamanan sistem informasi dalam proyek akademik.
 
 ---
 
-### 03 — Personal Portfolio FAIS
+## 📊 Laporan dan Ekspor Data
 
-**Personal Portfolio Website**
+Aplikasi menyediakan fitur pelaporan untuk membantu penyajian informasi layanan.
 
-A personal website showcasing my professional background, technical skills, education, certifications, and projects.
+Format ekspor yang tersedia:
 
-#### Key Features
+- CSV
+- Excel
+- PDF
 
-- Professional profile.
-- Project showcase.
-- Skills and technologies.
-- Education and work experience.
-- Certifications.
-- Contact information.
-
-**Technology:** HTML, CSS, JavaScript.
-
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/faismln14-svg/portofolio-pais)
+Fitur ini digunakan untuk membantu dokumentasi dan penyajian data hasil pengelolaan layanan.
 
 ---
 
-## 💼 Professional Experience
+## 🧰 Teknologi yang Digunakan
 
-### Warehouse Administrator
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**2025 – Present**
-
-- Manage warehouse administration and operational documentation.
-- Use SAP ERP to support warehouse data administration.
-- Monitor inventory data and stock records.
-- Support incoming and outgoing goods documentation.
-- Assist with warehouse reporting and data accuracy.
-
-### Warehouse Operator & Forklift Operator
-
-**PT Dharma Perkasa Gemilang (Mulia Group) | 2024 – 2025**
-
-- Supported warehouse operational activities.
-- Handled material movement and warehouse processes.
-- Operated forklifts according to operational and safety procedures.
-- Supported goods handling and warehouse organization.
+| Teknologi | Penggunaan |
+|---|---|
+| PHP | Logika aplikasi dan pemrosesan data sisi server. |
+| MySQL | Pengelolaan basis data. |
+| HTML | Struktur halaman aplikasi. |
+| CSS | Desain dan tata letak antarmuka. |
+| JavaScript | Interaksi dan fungsi pada halaman web. |
+| Bootstrap | Komponen dan tata letak antarmuka. |
 
 ---
 
-## 🎓 Education
+## 🚀 Cara Menjalankan Aplikasi
 
-**Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**
+### Persyaratan
 
-Undergraduate Student — Informatics Engineering  
-2026 – Present
+- PHP
+- MySQL
+- XAMPP
+- Web Browser
+- Visual Studio Code (opsional)
 
-*Active Student.*
+### Langkah Instalasi
+
+**1. Clone Repository**
+
+```bash
+git clone https://github.com/faismln14-svg/SIKBD-Project.git
+```
+
+**2. Pindahkan Folder Proyek**
+
+Letakkan folder proyek ke direktori:
+
+```text
+C:\xampp\htdocs\
+```
+
+**3. Jalankan XAMPP**
+
+Aktifkan layanan:
+
+- Apache
+- MySQL
+
+**4. Import Database**
+
+1. Buka phpMyAdmin.
+2. Buat database sesuai konfigurasi aplikasi.
+3. Import file database yang tersedia di repository.
+4. Sesuaikan konfigurasi koneksi database pada folder `config`.
+
+**5. Jalankan Aplikasi**
+
+Buka browser dan akses:
+
+```text
+http://localhost/SIKBD-Project/
+```
+
+> Pastikan nama folder dan konfigurasi database sesuai dengan lingkungan lokal yang digunakan.
 
 ---
 
-## 📜 Certifications
+## 🗂️ Struktur Repository
 
-- Occupational Health and Safety (K3) — Lifting and Transport Equipment.
-- Forklift Operator License.
-- Google Gemini Certificate.
+```text
+SIKBD-Project/
+│
+├── assets/
+├── config/
+├── database/
+├── includes/
+├── pages/
+│
+├── export.php
+├── index.php
+├── login.php
+├── logout.php
+│
+├── msi-service-management-banner.png
+├── msi-login.webp.png
+├── msi-dashboard.webp.png
+│
+├── KONSEP.md
+└── README.md
+```
 
----
-
-## 🌱 Currently Learning
-
-- IT Support and Technical Troubleshooting.
-- Computer Hardware and Software Maintenance.
-- Networking Fundamentals.
-- Linux and System Administration.
-- Database Management and SQL.
-- Web Application Development.
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=transparent&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=faismln14-svg&theme=transparent&hide_border=true)
-
----
-
-## 🤝 Let's Connect
-
-I am open to learning opportunities, collaboration, and discussions related to information technology, IT Support, system administration, and web development.
-
-[![Email](https://img.shields.io/badge/EMAIL-faismln14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faismln14@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Muhammad_Fais_Maulana-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-fais-maulana)
+*Struktur di atas merupakan gambaran direktori utama. File dan folder lain yang sudah tersedia tetap dipertahankan.*
 
 ---
 
-<p align="center">
+## 🧪 Pengujian Sistem
 
-**Thank you for visiting my GitHub profile!**
+Pengujian dilakukan dalam lingkungan lokal menggunakan XAMPP dan data simulasi.
 
-*Keep Learning, Keep Building, Keep Growing.*
+Aspek yang diuji meliputi:
+
+- Login dan autentikasi pengguna.
+- Hak akses berdasarkan role.
+- Pengelolaan data klien.
+- Pengajuan permintaan layanan.
+- Proses persetujuan dan pemrosesan layanan.
+- Pencatatan audit log.
+- Pembuatan laporan.
+- Ekspor data ke CSV, Excel, dan PDF.
+
+Pengujian ini ditujukan untuk memeriksa fungsi prototype dalam skenario akademik.
+
+---
+
+## 🎓 Konteks Akademik
+
+Proyek MSI Service Management dikembangkan sebagai implementasi pembelajaran di bidang Sistem Informasi dan Keamanan Basis Data.
+
+Melalui proyek ini, konsep pengelolaan basis data, hak akses pengguna, alur layanan, audit aktivitas, serta pengembangan aplikasi berbasis web diterapkan dalam sebuah studi kasus.
+
+**Institusi:** Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)  
+**Program Studi:** S1 Teknik Informatika  
+**Tahun:** 2026
+
+---
+
+## 👨‍💻 Project Developer
+
+**M. Fais Maulana**
+
+Informatics Engineering Student — Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)
+
+- GitHub: [@faismln14-svg](https://github.com/faismln14-svg)
+- LinkedIn: [Muhammad Fais Maulana](https://www.linkedin.com/in/muhammad-fais-maulana)
+- Email: faismln14@gmail.com
+
+---
+
+## 📚 References
+
+- [PT Mastersystem Infotama Tbk](https://www.mastersystem.co.id/ind/)
+- [Universitas Muhammadiyah Prof. Dr. Hamka](https://uhamka.ac.id/)
+
+---
+
+**MSI SERVICE MANAGEMENT**
+
+*Securing Data. Managing Services. Supporting Technology.*
+
+Developed for Academic Project by
 
 **FAIS.**
-
-</p>
