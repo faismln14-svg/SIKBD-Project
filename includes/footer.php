@@ -1,0 +1,1 @@
+</div><footer class="footer">© <?=date('Y')?> PT Mastersystem Infotama Tbk <span>Prototipe akademik · Bukan sistem resmi perusahaan</span></footer></main><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="assets/app.js"></script></body></html>

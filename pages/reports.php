@@ -1,0 +1,10 @@
+<?php require __DIR__.'/../includes/report.php'; [, $st]=report_data($pdo,'ringkasan'); [$h,$rows]=report_data($pdo,'pengajuan'); ?>
+<div class="page-heading"><div><h1>Laporan</h1><p class="text-muted">Pilih isi dan format, lalu cetak.</p></div><button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#cetak"><i class="bi bi-printer me-2"></i>Cetak Laporan</button></div>
+<div class="row g-3 mb-3"><?php foreach($st as [$nama,$n]):?><div class="col-6 col-md-3"><div class="stat-card"><div class="stat-label"><?=e($nama)?></div><div class="stat-number"><?=$n?></div></div></div><?php endforeach;?></div>
+<div class="content-card table-responsive"><h5>Pratinjau permintaan keamanan</h5><table class="table data-table"><tr><?php foreach($h as $c):?><th><?=$c?></th><?php endforeach;?></tr><?php foreach($rows as $r):?><tr><?php foreach($r as $v):?><td><?=e($v)?></td><?php endforeach;?></tr><?php endforeach;?></table></div>
+<div class="modal fade" id="cetak" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><form class="modal-content" action="export.php" method="get" target="_blank">
+<div class="modal-header"><h5 class="modal-title">Cetak Laporan</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+<div class="modal-body"><div class="d-flex justify-content-between"><b>Bagian laporan</b><label><input type="checkbox" id="semua" checked> Pilih semua</label></div>
+<?php foreach(report_sections() as $k=>$label):?><label class="pilih"><input type="checkbox" name="bagian[]" value="<?=$k?>" checked> <?=$label?></label><?php endforeach;?>
+<b class="d-block mt-3 mb-2">Format</b><div class="btn-group w-100"><?php foreach(['pdf'=>['PDF','filetype-pdf'],'excel'=>['Excel','file-earmark-spreadsheet'],'csv'=>['CSV','filetype-csv']] as $v=>[$n,$ic]):?><input type="radio" class="btn-check" name="format" value="<?=$v?>" id="f<?=$v?>" <?=$v==='pdf'?'checked':''?>><label class="btn btn-outline-primary" for="f<?=$v?>"><i class="bi bi-<?=$ic?>"></i> <?=$n?></label><?php endforeach;?></div></div>
+<div class="modal-footer"><button class="btn btn-primary w-100" id="unduh">Cetak</button></div></form></div></div>
